@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GIỚI THIỆU LỚP VĂN HÓA - TRUYỀN THÔNG K10</title>
+</head>
+
+<body bgcolor="white"> 
+    
+    <table width="100%" bgcolor="#007bff" border="0">
+        <tr>
+            <td cellpadding="10">
+                <h1 align="center">
+                    <font color="white">GIỚI THIỆU LỚP VĂN HÓA - TRUYỀN THÔNG K10</font>
+                </h1>
+            </td>
+        </tr>
+    </table>
+    
+    <br> <table width="100%" bgcolor="#F1F1F1" cellpadding="15" border="0">
+        <tr>
+            <td>
+                <p> 
+                   Lớp <b>Văn hóa - Truyền thông K10 </b> của Trường Đại học Khánh Hòa là một tập thể đoàn kết, năng động và đầy sáng tạo, luôn tích cực trong các hoạt động văn hóa và truyền thông của khoa và nhà trường tổ chức. Sẵn sàng tham gia những hoạt động cộng đồng do nhà trường và địa phương kêu gọi.
+                </p>
+            </td>
+        </tr>
+    </table>
+    
+    <br>
+
+    <table width="100%" bgcolor="#007bff" border="0">
+        <tr>
+            <td cellpadding="10">
+                <h2>
+                    <font color="white">Danh sách thành viên</font>
+                </h2>
+            </td>
+        </tr>
+    </table>
+
+    <table width="100%" bgcolor="#F1F1F1" cellpadding="15" border="0">
+        <tr>
+            <td>
+                <ul type="square">
+                    <li> Hồ Tú Vỹ </li>
+                    <li> Nguyễn Thị Bích Nghĩa  </li>
+                    <li> Võ Nguyễn Anh Minh </li>
+                    <li>  Lê Thanh Như Ngọc  </li>
+                    <li> Trần Lâm Thanh </li>
+                    <li> Giã Tấn Huy </li>
+                    <li>Nguyễn Xuân Tài </li>
+                    <li> Hồ Lê Tuấn Hùng</li>
+                </ul>
+            </td>
+        </tr>
+    </table>
+    
+    <br>
+
+    <table width="100%" bgcolor="#007bff" border="0">
+        <tr>
+            <td cellpadding="10">
+                <h2>
+                    <font color="white">Vai trò và hoạt động của lớp</font>
+                </h2>
+            </td>
+        </tr>
+    </table>
+
+    <table width="100%" bgcolor="#F1F1F1" cellpadding="15" border="0">
+        <tr>
+            <td>
+                <p> 
+                   chúng em sôi nổi cái hoạt động truyền thông của nhà trường và xã hội , lên ý tưởng cho những hoạt động thi đua của lớp , tổ chức hoạt động sự kiện bằng nhiều hình thức đầy thú vị và sáng tạo
+                </p>
+            </td>
+        </tr>
+    </table>
+    
+    <br>
+
+    <table width="100%" bgcolor="#007bff" border="0">
+        <tr>
+            <td cellpadding="10">
+                <h2>
+                    <font color="white">Hình ảnh hoạt động</font>
+                </h2>
+            </td>
+        </tr>
+    </table>
+
+    <table width="100%" bgcolor="#F1F1F1" cellpadding="15" border="0">
+        <tr>
+            <td align="center">
+                <img src="z7259011822517_01ed297f2b4dbe730ffd1be46e9cbe69.jpg" width="400" alt="Hình ảnh lớp K9 tham gia dự án cộng đồng">
+                <p> <i>Hình ảnh tập thể lớp Văn hóa-Truyền thông K9 trong dự án truyền thông bảo tồn biển đảo.</i> </p>
+            </td>
+        </tr>
+    </table>
+
+    <br>
+
+    <table width="100%" bgcolor="#007bff" border="0">
+        <tr>
+            <td cellpadding="10">
+                <h3>
+                    <font color="white">Liên hệ</font>
+                </h3>
+            </td>
+        </tr>
+    </table>
+
+    <table width="100%" bgcolor="#F1F1F1" cellpadding="15" border="0">
+        <tr>
+            <td>
+                <p>Nếu bạn muốn tìm hiểu thêm, vui lòng liên hệ qua email của chúng tôi: <a href="mailto:lthanhnhungoc91@gmail.com"> <b>lthanhnhungoc91@gmail.com</b> </a>. </p>
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
